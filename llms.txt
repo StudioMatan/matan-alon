@@ -1,0 +1,62 @@
+# Matan Alon, Security & IT advisory
+
+> Matan Alon is an independent security engineer based in Israel. He helps startups, founders, CEOs and IT teams in Europe and Israel make security and IT decisions and then implements them himself. Areas: identity and access, laptops and phones (EDR and MDM), email security, cloud (AWS, Azure, Microsoft 365), and AI and security automation. Engagements are fixed-price reviews, decision briefs and projects, or a monthly part-time security lead. He does not offer hourly IT support, help-desk work, 24/7 monitoring, penetration testing or legal advice.
+
+## Who he works with
+
+- Founders and CEOs of startups and growing companies, often after a customer or investor security questionnaire.
+- COOs and CFOs of established companies, often after a phishing or fake-invoice near miss or an insurance renewal.
+- Heads of IT who need a senior security engineer for a specific project or a second opinion.
+- Time zone: Israel (one hour ahead of Central European Time). Languages: English and Hebrew.
+
+## Areas
+
+- Identity and access: who can sign in to what, and how access changes when people join, move or leave. Admin and privileged access, and access for AI agents (each agent gets its own identity and least-privilege permissions). Microsoft Entra ID, Okta, Active Directory, Google Workspace, SSO (SAML, OIDC), MFA, Conditional Access.
+- Laptops and phones: endpoint detection and response (EDR) such as CrowdStrike Falcon or SentinelOne; mobile device management (MDM) such as Microsoft Intune or Jamf; secure access for personal devices (BYOD), guests and outside contractors; written security and MDM policies with rollout steps.
+- Email: choosing, setting up and tuning an email security system that fits the company, from self-running protection to fine-grained configurable platforms. Protection against phishing, impersonation and fake invoices. Microsoft 365, Google Workspace, SPF, DKIM, DMARC.
+- Cloud: AWS and Azure infrastructure plus cloud security tools (for example AWS GuardDuty and Security Hub, Microsoft Defender for Cloud), admin access, alerting and logging.
+- AI agents and automation: custom AI agents and workflows for repetitive work (alert triage, turning HR changes into account changes, reporting), with least-privilege access to company data; rules for which AI tools can reach which data.
+
+## Ways to work (prices in EUR, excluding VAT)
+
+Prices follow the amount of work, which depends on company size and complexity. The standard of work is the same at every size. Day rate €2,000.
+
+- Security Review: from €5,000, fixed, 2 weeks. Read-only review of identity, devices, email and cloud: what exists, what is missing, and a prioritised scope of work. The client's team does its own inventory using the gap list. Fixing the findings is a separate project.
+- Decision Brief: from €3,500, fixed, 1 to 2 weeks. Help choosing a tool or setup: a written recommendation for one decision, for example choosing an EDR, MDM or email security product.
+- Security Project: from €8,000, fixed, 3 to 8 weeks. Implementation such as a secure setup for a new startup, an MFA rollout, admin access cleanup, EDR or MDM rollout, email protection, a cloud baseline, secure setup for AI tools, or custom AI agents and workflows. Tested and handed over.
+- Monthly Security Lead: from €3,000 per month, 3-month minimum. A part-time senior security owner with replies within one working day. 1 day a month €3,000; 2 days a month €5,000; 1 day a week €9,000; 2 days a week €16,000. A single day with no commitment €3,000. Extra day booked ahead for monthly clients €2,500; urgent or out-of-hours help €350 an hour, 2-hour minimum, best effort, no 24/7 cover.
+
+Starting prices by company size:
+
+| Company size | Security Review | Decision Brief | Security Project | Monthly Security Lead (suggested) |
+|---|---|---|---|---|
+| Up to 50 people | from €5,000 | from €3,500 | from €8,000 | 1 day a month, €3,000 |
+| 51 to 250 | from €8,000 | from €5,000 | from €14,000 | 2 days a month, €5,000 |
+| 251 to 1,000 | from €12,000 | from €6,000 | from €22,000 | 1 day a week, €9,000 |
+| Over 1,000 | quoted | quoted | quoted | 2 days a week, €16,000, or quoted |
+
+Offices and countries, extra systems or regulation can raise the price; a very simple setup can lower it. The final fee is fixed in writing before work starts. Licences and cloud costs are paid separately.
+
+## Product: AI SOAR Reporter
+
+https://matanalon.com/soar.html
+
+- Turns each security alert (EDR first: CrowdStrike, then SentinelOne and Defender for Endpoint) into an analyst-style report in the team's chat (Slack, Microsoft Teams, Google Chat, email or a ticket) within minutes: the exact user behind the device, threat reputation, a check against the company's own policies, next steps and a suggested policy fix. It recommends; it does not act on alerts.
+- SaaS: the engine runs in Matan's cloud in an EU region; reports are stored in a bucket in the client's own AWS account.
+- Plans: Starter up to 100 alerts a month, €750; Team up to 500, €1,500; Company up to 2,000, €3,000; more is quoted. One-time setup €4,000. Prices excluding VAT.
+
+## Background
+
+- Currently an identity and access security engineer in an environment of more than 100,000 users.
+- Previously: security engineering and systems administration for a global company of 1,300+ users (hybrid identity, EDR, email security, AI agents on AWS); IT and security for a 300+ person deep-tech startup (Entra ID, Okta, Google Workspace, SentinelOne, Intune); security advisory for small and mid-sized companies at an IT security integrator.
+- Builds AI agents and security automation (SOAR) for security operations. Public, sanitised examples: https://github.com/StudioMatan
+  - AI SOAR Reporter (EDR, SQS, Lambda, Claude, Slack): https://github.com/StudioMatan/soar-edr-reporter
+  - Security agent workspace (router plus one agent per domain): https://github.com/StudioMatan/claude-agentic-workspace
+  - IT agents framework (skills as runbooks, secrets in a vault): https://github.com/StudioMatan/claude-it-agents
+- Training: AWS Certified Solutions Architect Associate; cyber security and cloud programme at Bar-Ilan University, including Certified Network Defender (400 hours).
+
+## Contact
+
+- Contact form: https://matanalon.com/#contact
+- LinkedIn: https://www.linkedin.com/in/matan-alonn/
+- Website: https://matanalon.com/

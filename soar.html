@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; frame-src 'none'; form-action 'none'; upgrade-insecure-requests">
+  <title>AI SOAR Reporter | Matan Alon</title>
+  <meta name="description" content="AI SOAR Reporter turns every security alert into an analyst-style report in your team's chat within minutes: the user behind the device, threat reputation, a check against company policy and a suggested fix. SaaS, nothing to install, reports stored in your own cloud. From €750 a month.">
+  <link rel="canonical" href="https://matanalon.com/soar.html">
+  <link rel="alternate" type="text/plain" href="./llms.txt" title="Plain-text summary for AI assistants">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="AI SOAR Reporter | Matan Alon">
+  <meta property="og:description" content="Every security alert, explained in your team's chat within minutes.">
+  <meta property="og:url" content="https://matanalon.com/soar.html">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI SOAR Reporter",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Web (SaaS)",
+        "description": "Turns security alerts into plain analyst reports in the team's chat, with a suggested policy fix. Reports are stored in the client's own cloud storage.",
+        "creator": { "@id": "https://matanalon.com/#matan" },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "EUR",
+          "lowPrice": 750,
+          "highPrice": 3000,
+          "offerCount": 3
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./">Matan Alon</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#plans">Plans</a>
+        <a href="./#about">About me</a>
+        <a class="nav-cta" href="./#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero product-hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">AI SOAR Reporter</p>
+          <h1>Every security alert, explained in your team's chat within minutes.</h1>
+          <p class="lede">When your endpoint protection flags something, you get a security analyst's report: what happened, who was using the device, whether it breaks your company's own policies, what to do now, and which policy would stop it next time.</p>
+          <p class="product-price">From €750 a month <span>plus a one-time €4,000 setup</span></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="./#contact">Ask for a demo</a>
+            <a class="btn btn-ghost" href="#plans">See pricing</a>
+          </div>
+        </div>
+
+        <figure class="report" aria-label="Sample report as it appears in chat">
+          <div class="report-bar"><span class="report-dot"></span><span>#security-alerts</span><span class="report-time">11 min after the alert</span></div>
+          <div class="report-body">
+            <p class="report-verdict">True positive: unapproved software</p>
+            <dl class="report-facts">
+              <div><dt>Device</dt><dd>LT-0142, Windows laptop</dd></div>
+              <div><dt>User</dt><dd>J. Doe, Finance, matched from sign-in data</dd></div>
+              <div><dt>Indicators</dt><dd>Known adware bundle, flagged by 38 of 70 engines</dd></div>
+              <div><dt>Company policy</dt><dd>Not on the approved software list</dd></div>
+            </dl>
+            <p class="report-label">Do now</p>
+            <p>Remove the browser bundle and run a full scan. No sign of data access or spread.</p>
+            <p class="report-label">Suggested policy</p>
+            <p>Block unapproved browser installs in MDM. Rollout steps are in this month's policy report.</p>
+          </div>
+          <figcaption>Sample report. Names and numbers are made up.</figcaption>
+        </figure>
+      </div>
+      <div class="wrap">
+        <dl class="proof">
+          <div><dt>About 11 minutes</dt><dd>from alert to report, down from up to three days</dd></div>
+          <div><dt>Nothing to install</dt><dd>SaaS: no servers or SOAR platform to run</dd></div>
+          <div><dt>Your data stays yours</dt><dd>reports are stored in your own cloud storage</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section product-how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How it works</h2>
+        <ol class="flow-steps">
+          <li><h3>An alert fires</h3><p>Your EDR sends it the moment it happens. CrowdStrike first, with SentinelOne and Defender for Endpoint next.</p></li>
+          <li><h3>It gets the facts</h3><p>The device, the exact person using it (matched from whichever identity, device or asset tools you have), and the reputation of every file, domain and IP involved.</p></li>
+          <li><h3>The report is written</h3><p>An AI model writes it the way an analyst would: a verdict, a check against your internal policies, and next steps. Ten alerts from one person in one session become one report.</p></li>
+          <li><h3>Your team reads it</h3><p>In Slack, Microsoft Teams, Google Chat, email or a ticket. The report recommends; your team decides.</p></li>
+        </ol>
+        <div class="split">
+          <div>
+            <h3>Where things live</h3>
+            <p>The engine runs in my cloud, so there's nothing for you to host or patch. Every report is saved to a storage bucket in your own AWS account, with a simple page to browse your alert history. If you ever leave, the history stays with you.</p>
+          </div>
+          <div>
+            <h3>Every month</h3>
+            <p>A digest of what happened, plus a policy report: the gaps your alerts point to, the policy that closes each one, and the steps to roll it out in your tools.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="plans" aria-labelledby="plans-title">
+      <div class="wrap">
+        <h2 id="plans-title">Pricing</h2>
+        <div class="price-row">
+          <div class="price-col">
+            <h3>Starter</h3>
+            <p class="price-big">€750<span>/month</span></p>
+            <p>Up to 100 alerts a month</p>
+          </div>
+          <div class="price-col">
+            <h3>Team</h3>
+            <p class="price-big">€1,500<span>/month</span></p>
+            <p>Up to 500 alerts a month</p>
+          </div>
+          <div class="price-col">
+            <h3>Company</h3>
+            <p class="price-big">€3,000<span>/month</span></p>
+            <p>Up to 2,000 alerts a month</p>
+          </div>
+        </div>
+        <p class="price-terms">One-time setup €4,000. Pay yearly and get two months included. Prices in euros, excluding VAT.</p>
+        <p class="price-compare">For scale: handling 100 alerts a month by hand takes about 50 hours of staff time, roughly €3,000. A security analyst costs €5,000 to €8,000 a month.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <h2 id="faq-title">Questions</h2>
+        <div class="faq">
+          <details><summary>Does it act on alerts by itself?</summary><p>No. It reads and explains. Isolating a device or deleting a file stays with your team.</p></details>
+          <details><summary>Where is the data processed and stored?</summary><p>Alerts are processed in an EU region and aren't kept once the report is written. Reports are saved in a bucket in your AWS account. The AI provider runs with zero data retention.</p></details>
+          <details><summary>What if the tools change?</summary><p>New EDR, identity or chat tool: I add the connector, with a fixed price agreed first.</p></details>
+          <details><summary>What happens if the service stops?</summary><p>New reports stop. Your full report history stays in your bucket, readable without me.</p></details>
+          <details><summary>No AWS account?</summary><p>I can store the reports for you instead, in the EU.</p></details>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="./#contact">Ask for a demo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Matan Alon</p>
+      <nav aria-label="Elsewhere">
+        <a href="./">Security &amp; IT advisory</a>
+        <a href="https://www.linkedin.com/in/matan-alonn/" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://github.com/StudioMatan" rel="me noopener" target="_blank">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

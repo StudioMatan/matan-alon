@@ -1,17 +1,14 @@
-# NOEMA website
+# matanalon.com
 
-A standalone, responsive website for NOEMA — independent technology advisory, security and privacy.
+Personal site of Matan Alon, security engineer: security and IT advisory for companies in Israel and Europe, plus the AI SOAR Reporter product page.
 
-## Preview locally
-Open `index.html` in a browser. No build step or package installation is required.
+Static HTML, CSS and vanilla JavaScript. No build step and no inline scripts (strict Content Security Policy).
 
-## Publish a preview
-This repository can be connected to Netlify as a separate site. Use the repository root as the publish directory; there is no build command.
+| File | What it is |
+|---|---|
+| `index.html` | Advisory site: where I help, ways to work, projects, about, contact |
+| `soar.html` | AI SOAR Reporter product page |
+| `llms.txt` | Plain-text summary for AI assistants |
+| `robots.txt`, `sitemap.xml` | Search and AI crawler access |
 
-## Contact form
-The current form opens the visitor's email application with a pre-filled message addressed to `matan94alon@gmail.com`. It does not send submissions in the background. Before production launch, connect a form service or server-side endpoint if you want submissions delivered without requiring the visitor's email application.
-
-## Notes
-- The current live NOEMA website is not connected to or modified by this repository.
-- Team roles are described without invented names, credentials or client claims.
-- Review the privacy/legal wording and contact details before public launch.
+Preview: open `index.html`, or run `python3 -m http.server` in this folder.
