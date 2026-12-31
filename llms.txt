@@ -1,13 +1,13 @@
-# Matan Alon, Security & IT advisory
+# Matan Alon, Security & systems advisory
 
-> Matan Alon is an independent security engineer based in Israel. He helps startups, founders, CEOs and IT teams in Europe and Israel make security and IT decisions and then implements them himself. Areas: identity and access, laptops and phones (EDR and MDM), email security, cloud (AWS, Azure, Microsoft 365), and AI and security automation. Engagements are fixed-price reviews, decision briefs and projects, or a monthly part-time security lead. He does not offer hourly IT support, help-desk work, 24/7 monitoring, penetration testing or legal advice.
+> Matan Alon is an independent security engineer based in Israel. He helps startups, founders, CEOs and technical leaders worldwide make security and systems decisions and then implements them himself. Areas: identity and access, laptops and phones (EDR and MDM), email security, cloud (AWS, Azure, Microsoft 365), and AI and security automation. Engagements are fixed-price reviews, decision briefs and projects, or a monthly part-time security lead. He does not offer hourly IT support, help-desk work, 24/7 monitoring, penetration testing or legal advice.
 
 ## Who he works with
 
 - Founders and CEOs of startups and growing companies, often after a customer or investor security questionnaire.
 - COOs and CFOs of established companies, often after a phishing or fake-invoice near miss or an insurance renewal.
-- Heads of IT who need a senior security engineer for a specific project or a second opinion.
-- Time zone: Israel (one hour ahead of Central European Time). Languages: English and Hebrew.
+- Heads of technology and systems who need a senior security engineer for a specific project or a second opinion.
+- Based in Israel, works with companies worldwide. Time zone: Israel, one hour ahead of Central European Time, with good overlap with European days and US mornings. Languages: English and Hebrew.
 
 ## Areas
 
@@ -37,22 +37,22 @@ Starting prices by company size:
 
 Offices and countries, extra systems or regulation can raise the price; a very simple setup can lower it. The final fee is fixed in writing before work starts. Licences and cloud costs are paid separately.
 
-## Product: AI SOAR Reporter
+## Product: Plumb
 
-https://matanalon.com/soar.html
+https://matanalon.com/plumb.html
 
-- Turns each security alert (EDR first: CrowdStrike, then SentinelOne and Defender for Endpoint) into an analyst-style report in the team's chat (Slack, Microsoft Teams, Google Chat, email or a ticket) within minutes: the exact user behind the device, threat reputation, a check against the company's own policies, next steps and a suggested policy fix. It recommends; it does not act on alerts.
+- Plumb gives each security alert a full security analysis. It turns each alert (EDR first: CrowdStrike, then SentinelOne and Defender for Endpoint) into an analyst-style report in the team's chat (Slack, Microsoft Teams, Google Chat, email or a ticket) within minutes: the exact user behind the device, threat reputation, a check against the company's own policies, next steps and a suggested policy fix. It recommends; it does not act on alerts.
 - SaaS: the engine runs in Matan's cloud in an EU region; reports are stored in a bucket in the client's own AWS account.
 - Plans: Starter up to 100 alerts a month, €750; Team up to 500, €1,500; Company up to 2,000, €3,000; more is quoted. One-time setup €4,000. Prices excluding VAT.
 
 ## Background
 
 - Currently an identity and access security engineer in an environment of more than 100,000 users.
-- Previously: security engineering and systems administration for a global company of 1,300+ users (hybrid identity, EDR, email security, AI agents on AWS); IT and security for a 300+ person deep-tech startup (Entra ID, Okta, Google Workspace, SentinelOne, Intune); security advisory for small and mid-sized companies at an IT security integrator.
+- Previously: security engineering and systems administration for a global company of 1,300+ users (hybrid identity, EDR, email security, AI agents on AWS); security and systems for a 300+ person deep-tech startup (Entra ID, Okta, Google Workspace, SentinelOne, Intune); security advisory for small and mid-sized companies at a security integrator.
 - Builds AI agents and security automation (SOAR) for security operations. Public, sanitised examples: https://github.com/StudioMatan
-  - AI SOAR Reporter (EDR, SQS, Lambda, Claude, Slack): https://github.com/StudioMatan/soar-edr-reporter
+  - Plumb, a full security analysis of every alert (serverless on AWS): https://matanalon.com/plumb.html
   - Security agent workspace (router plus one agent per domain): https://github.com/StudioMatan/claude-agentic-workspace
-  - IT agents framework (skills as runbooks, secrets in a vault): https://github.com/StudioMatan/claude-it-agents
+  - Security operations framework (skills as runbooks, secrets in a vault): https://github.com/StudioMatan/claude-it-agents
 - Training: AWS Certified Solutions Architect Associate; cyber security and cloud programme at Bar-Ilan University, including Certified Network Defender (400 hours).
 
 ## Contact
